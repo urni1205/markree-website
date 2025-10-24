@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>マークリー│トータルビルメンテナンス</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="マークリーはビル・施設の清掃および管理を行う企業です。example">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- グリーン基調の追加CSS -->
+<style>
+:root {
+  --main-green: #3cb371;   /* ← 変更済みメインカラー */
+  --light-green: #b2f0c2;  /* 補色トーンとして明るめ */
+  --bg-light: #f7fff8;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: #333;
+}
+
+header {
+  background: var(--main-green);
+  color: white;
+}
+
+#logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2em;
+}
+
+/* メニューバーの色設定 */
+#menubar {
+  border-bottom: 2px solid var(--main-green);
+}
+
+#menubar nav ul li a {
+  color: var(--main-green); 
+  font-weight: bold;
+  display: block;
+  padding: 12px 20px;
+  transition: 0.3s;
+}
+
+/* ホバー時に反転 */
+#menubar nav ul li a:hover {
+  background: var(--main-green);
+  color: white;
+}
+
+/* ドロップダウンメニュー（SERVICEの中） */
+#menubar nav ul ul li a {
+  background: #f4fff7;
+  color: var(--main-green);
+}
+
+#menubar nav ul ul li a:hover {
+  background: var(--main-green);
+  color: white;
+}
+
+
+/* スライドショー背景を緑トーン */
+.slide1, .slide2, .slide3 {
+  background-color: var(--main-green);
+  background-blend-mode: multiply;
+}
+
+/* ボタン */
+.btn-border-radius a {
+  border: 2px solid var(--light-green);
+  color: white;
+  background: transparent;
+  border-radius: 30px;
+  padding: 8px 20px;
+  transition: 0.3s;
+}
+
+.btn-border-radius a:hover {
+  background: var(--light-green);
+  color: var(--main-green);
+}
+
+/* フッター */
+footer {
+  background: var(--main-green);
+  color: var(--main-green);
+  text-align: center;
+  padding: 20px;
+}
+
+#footermenu a {
+  color: var(--main-green);
+}
+
+/* hosokuの文字を大きくする */
+main h2 .hosoku {
+    font-size: 0.5em !important;  /* 親h2の60%に拡大 */
+    font-weight: bold;             /* 太くする */
+    display: block;
+}
+
+</style>
+</head>
+
+<body class="home">
+
+<div id="container">
+
+<header>
+  <h1 id="logo"><a href="index.html">株式会社マークリー</a></h1>
+
+  <div id="menubar">
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="#">SERVICE</a>
+          <ul>
+            <li><a href="service.html">〇〇</a></li>
+            <li><a href="service.html">〇〇</a></li>
+            <li><a href="service.html">〇〇</a></li>
+          </ul>
+        </li>
+        <li><a href="company.html">COMPANY</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<aside id="mainimg">
+
+  <div class="slide slide1" style="background-image:url('images/clean1.jpg'); background-size:cover;">
+    <div>
+      <h1>〇〇<br>〇〇</h1>
+      <p>example</p>
+      <p class="btn-border-radius"><a href="#">もっと詳しくみる</a></p>
+    </div>
+  </div>
+
+  <div class="slide slide2" style="background-image:url('images/clean2.jpg'); background-size:cover;">
+    <div>
+      <h1>〇〇<br>〇〇〇〇</h1>
+      <p>example</p>
+      <p class="btn-border-radius"><a href="#">もっと詳しくみる</a></p>
+    </div>
+  </div>
+
+  <div class="slide slide3" style="background-image:url('images/clean3.jpg'); background-size:cover;">
+    <div>
+      <h1>〇〇</h1>
+      <p>example</p>
+      <p class="btn-border-radius"><a href="#">もっと詳しくみる</a></p>
+    </div>
+  </div>
+
+</aside>
+
+<div id="contents">
+
+<main>
+
+<section class="bg1">
+  <h2 class="c"><span class="fade-in-text">Service</span><span class="hosoku">事業内容</span></h2>
+
+  <div class="list-grid1">
+
+    <div class="list">
+      <figure><img src="images/clean_building.jpg" alt="ビル清掃"></figure>
+      <div class="text">
+        <h4>〇〇</h4>
+        <p>example</p>
+      </div>
+      <p class="btn"><a href="service.html">詳しくみる</a></p>
+    </div>
+
+    <div class="list">
+      <figure><img src="images/maintenance.jpg" alt="設備管理"></figure>
+      <div class="text">
+        <h4>〇〇</h4>
+        <p>example</p>
+      </div>
+      <p class="btn"><a href="service.html">詳しくみる</a></p>
+    </div>
+
+    <div class="list">
+      <figure><img src="images/clean_team.jpg" alt="〇〇"></figure>
+      <div class="text">
+        <h4>〇〇</h4>
+        <p>example</p>
+      </div>
+      <p class="btn"><a href="service.html">詳しくみる</a></p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2><span class="fade-in-text">News</span><span class="hosoku">お知らせ</span></h2>
+  <dl class="new">
+    <dt>2025/00/00<span>更新</span></dt>
+    <dd>公式サイトをリニューアルしました。</dd>
+       <dt>2025/00/00<span>採用情報</span></dt>
+    <dd>スタッフ募集中です。</dd>
+  </dl>
+</section>
+
+<section>
+  <h2><span class="fade-in-text">About Us</span><span class="hosoku">会社概要</span></h2>
+  <p>example</p>
+</section>
+
+</main>
+</div>
+
+<ul id="footermenu">
+  <li><a href="index.html">HOME</a></li>
+  <li><a href="service.html">SERVICE</a></li>
+  <li><a href="company.html">COMPANY</a></li>
+  <li><a href="contact.html">CONTACT</a></li>
+</ul>
+
+<footer>
+  <small>Copyright&copy; Markly All Rights Reserved.</small>
+</footer>
+
+<div class="pagetop"><a href="#"><i class="fas fa-angle-double-up"></i></a></div>
+
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
